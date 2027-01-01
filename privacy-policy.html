@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Scan Archiva</title>
+  <meta name="description" content="Privacy Policy for Scan Archiva Android application by Georgios Papadakos (Greece / EU)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark sans">SA</span>
+        <span class="brand-title">Scan Archiva</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">
+          <span class="lang-en">Overview</span>
+          <span class="lang-el">Επισκόπηση</span>
+        </a>
+        <a class="active" href="privacy-policy.html">
+          <span class="lang-en">Privacy Policy</span>
+          <span class="lang-el">Πολιτική Απορρήτου</span>
+        </a>
+        <a href="terms.html">
+          <span class="lang-en">Terms &amp; Conditions</span>
+          <span class="lang-el">Όροι Χρήσης</span>
+        </a>
+        <a href="support.html">
+          <span class="lang-en">Support</span>
+          <span class="lang-el">Υποστήριξη</span>
+        </a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+          <button type="button" class="lang-btn" id="btn-el" onclick="setLang('el')">EL</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-card">
+      <!-- ENGLISH PRIVACY POLICY -->
+      <div class="lang-en">
+        <h1>Privacy Policy</h1>
+        <p class="doc-meta sans">
+          App: <strong>Scan Archiva</strong> &nbsp;•&nbsp;
+          Data Controller / Developer: <strong>Georgios Papadakos</strong> (Greece, EU) &nbsp;•&nbsp;
+          Effective Date: December 31, 2026 &nbsp;•&nbsp;
+          Contact: <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>
+        </p>
+
+        <div class="callout sans">
+          <strong>Summary:</strong> Scan Archiva is a free, ad-free, <strong>100% offline</strong> app with zero internet permissions, no accounts, no analytics, and no in-app purchases. The developer collects <strong>zero personal data</strong>. Document scanning, perspective cropping, enhancement filters, and PDF merging run entirely on your device.
+        </div>
+
+        <h2>1. Data Controller &amp; Developer Information</h2>
+        <p>The developer and data controller responsible for <strong>Scan Archiva</strong> is:</p>
+        <p><strong>Georgios Papadakos</strong><br />
+        Jurisdiction: Greece (European Union)<br />
+        Email: <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a></p>
+
+        <h2>2. Information We Do Not Collect</h2>
+        <p>Scan Archiva does not require registration or sign-in, declares <strong>no network or internet permissions</strong>, and does <strong>not</strong> collect, store, sell, or transmit to any server any personal identifiers (such as name, email, phone number), device identifiers, advertising IDs, analytics, crash telemetry, or location data. The App contains <strong>no advertisements</strong> and <strong>no in-app purchases</strong>.</p>
+
+        <h2>3. 100% On-Device Processing &amp; ML Kit</h2>
+        <ul>
+          <li><strong>Document Scanning (ML Kit &amp; Offline CameraX):</strong> Scan Archiva uses the on-device <strong>Google Play Services ML Kit Document Scanner</strong> for smart document capture. Google Play Services may independently download or update the ML Kit scanner module on your device; any Play Services module delivery is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. When Google Play Services is unavailable, Scan Archiva automatically falls back to a <strong>100% offline CameraX</strong> scanner.</li>
+          <li><strong>Editing, Filters &amp; PDF Merging:</strong> 4-corner perspective cropping, enhancement filters, brightness/contrast adjustments, and multi-page PDF generation and merging run <strong>100% offline on your device</strong>.</li>
+        </ul>
+
+        <h2>4. Permissions &amp; System Handoffs Explained</h2>
+        <ul>
+          <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Requested only when you capture documents using the built-in CameraX fallback scanner. Camera frames are processed strictly in memory and never transmitted off your device.</li>
+          <li><strong>No Network Permissions:</strong> Scan Archiva does <strong>not</strong> request <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permissions.</li>
+          <li><strong>Photos &amp; Files (Zero Broad Storage Permissions):</strong> Scan Archiva does <strong>not</strong> request broad storage permissions (such as <code>READ_EXTERNAL_STORAGE</code> or <code>READ_MEDIA_IMAGES</code>). Importing photos uses the zero-permission Android Photo Picker, and exported PDFs/images are saved via Android Scoped Storage (<code>MediaStore</code>) into <code>Documents/ScanArchiva</code> and <code>Pictures/ScanArchiva</code>.</li>
+          <li><strong>Email &amp; System Share Sheet:</strong> When you tap <em>Email</em> (<code>ACTION_SEND</code> / <code>SENDTO mailto:</code>) or <em>Share</em>, Android hands off the selected document URI directly to your chosen email client or third-party app. The developer never sees recipients, email content, or shared destinations.</li>
+        </ul>
+
+        <h2>5. Local Storage, Android Auto Backup &amp; Deletion Rights</h2>
+        <ul>
+          <li><strong>Local Storage:</strong> All scanned PDFs and images reside strictly on your device's local storage. You can rename, share, or permanently delete any file at any time from inside Scan Archiva or your device's Files app.</li>
+          <li><strong>Android System Auto Backup:</strong> Lightweight app preferences may be included in Android's standard system Auto Backup managed by Google on your own Google account if enabled in your Android system settings — never on developer servers.</li>
+          <li><strong>Complete Removal:</strong> Uninstalling Scan Archiva removes all app preferences and internal cache immediately; clearing app data resets all local preferences.</li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Scan Archiva does not knowingly collect any personal information from children under 16 (or the applicable age of digital consent in your EU Member State) or from adults, as the developer does not collect personal data through the App.</p>
+
+        <h2>7. GDPR &amp; European Union User Rights</h2>
+        <p>Because Scan Archiva does not collect or store personal data on developer servers, you remain in direct control of all files stored locally on your device. Under Articles 13–22 of the EU General Data Protection Regulation (GDPR), you have the right to request information, access, rectification, erasure, restriction of processing, data portability, and objection regarding any personal data you voluntarily send us (for example, if you email us for support).</p>
+        <p>If you believe your data protection rights have been infringed, you also have the right to lodge a complaint with the <strong>Hellenic Data Protection Authority (ΑΠΔΠΧ)</strong> at <a href="https://www.dpa.gr" target="_blank" rel="noopener noreferrer">www.dpa.gr</a>, or with the supervisory authority in your EU Member State of habitual residence.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in the App or applicable laws. Any updated version will be published on this page with a revised effective date. Please also review our <a href="terms.html">Terms &amp; Conditions</a>.</p>
+
+        <h2>9. Contact</h2>
+        <p>For any privacy questions, GDPR inquiries, or support requests, please contact:</p>
+        <p><strong>Georgios Papadakos</strong> (Greece, EU)<br />
+        Email: <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a></p>
+      </div>
+
+      <!-- GREEK PRIVACY POLICY (100% SECTION PARITY) -->
+      <div class="lang-el">
+        <h1>Πολιτική Απορρήτου</h1>
+        <p class="doc-meta sans">
+          Εφαρμογή: <strong>Scan Archiva</strong> &nbsp;•&nbsp;
+          Υπεύθυνος Επεξεργασίας / Προγραμματιστής: <strong>Γεώργιος Παπαδάκος</strong> (Ελλάδα, ΕΕ) &nbsp;•&nbsp;
+          Ημερομηνία Ισχύος: 31 Δεκεμβρίου 2026 &nbsp;•&nbsp;
+          Επικοινωνία: <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>
+        </p>
+
+        <div class="callout sans">
+          <strong>Σύνοψη:</strong> Το Scan Archiva είναι μια δωρεάν, <strong>100% εκτός σύνδεσης</strong> εφαρμογή χωρίς δικαιώματα διαδικτύου, χωρίς διαφημίσεις, χωρίς λογαριασμούς, χωρίς analytics και χωρίς αγορές εντός εφαρμογής. Ο προγραμματιστής συλλέγει <strong>μηδενικά προσωπικά δεδομένα</strong>. Η σάρωση, η περικοπή, τα φίλτρα και η ένωση PDF εκτελούνται αποκλειστικά στη συσκευή σας.
+        </div>
+
+        <h2>1. Υπεύθυνος Επεξεργασίας &amp; Στοιχεία Προγραμματιστή</h2>
+        <p>Υπεύθυνος επεξεργασίας και προγραμματιστής της εφαρμογής <strong>Scan Archiva</strong> είναι:</p>
+        <p><strong>Γεώργιος Παπαδάκος</strong><br />
+        Δικαιοδοσία: Ελλάδα (Ευρωπαϊκή Ένωση)<br />
+        Email: <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a></p>
+
+        <h2>2. Δεδομένα που ΔΕΝ Συλλέγουμε</h2>
+        <p>Το Scan Archiva δεν απαιτεί εγγραφή ή σύνδεση, <strong>δεν ζητά κανένα δικαίωμα πρόσβασης στο διαδίκτυο</strong> και <strong>δεν</strong> συλλέγει, αποθηκεύει, πωλεί ή αποστέλλει σε κανέναν διακομιστή προσωπικά στοιχεία (όνομα, email, τηλέφωνο), αναγνωριστικά συσκευής ή διαφήμισης, στατιστικά χρήσης (analytics), αναφορές σφαλμάτων (telemetry) ή δεδομένα τοποθεσίας. Η Εφαρμογή <strong>δεν περιέχει διαφημίσεις</strong> και <strong>δεν διαθέτει αγορές εντός εφαρμογής</strong>.</p>
+
+        <h2>3. 100% Τοπική Επεξεργασία &amp; ML Kit</h2>
+        <ul>
+          <li><strong>Σάρωση Εγγράφων (ML Kit &amp; Εκτός Σύνδεσης CameraX):</strong> Το Scan Archiva χρησιμοποιεί την τοπική μονάδα <strong>Google Play Services ML Kit Document Scanner</strong> για έξυπνη λήψη εγγράφων. Το Google Play Services ενδέχεται να κατεβάσει ή να ενημερώσει ανεξάρτητα τη μονάδα σάρωσης στη συσκευή σας· η διαδικασία αυτή διέπεται από την <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Πολιτική Απορρήτου της Google</a>. Εάν το Google Play Services δεν είναι διαθέσιμο, το Scan Archiva μεταβαίνει αυτόματα σε <strong>100% εκτός σύνδεσης CameraX</strong> σαρωτή.</li>
+          <li><strong>Επεξεργασία, Φίλτρα &amp; Ένωση PDF:</strong> Η περικοπή 4 γωνιών, τα φίλτρα βελτίωσης, οι ρυθμίσεις φωτεινότητας/αντίθεσης και η δημιουργία/ένωση πολυσέλιδων PDF εκτελούνται <strong>100% εκτός σύνδεσης στη συσκευή σας</strong>.</li>
+        </ul>
+
+        <h2>4. Επεξήγηση Δικαιωμάτων (Permissions) &amp; Ενεργειών Συστήματος</h2>
+        <ul>
+          <li><strong>Κάμερα (<code>android.permission.CAMERA</code>):</strong> Ζητείται μόνο όταν σαρώνετε έγγραφα μέσω της ενσωματωμένης κάμερας CameraX. Τα καρέ της κάμερας επεξεργάζονται αποκλειστικά στη μνήμη και δεν αποστέλλονται ποτέ εκτός συσκευής.</li>
+          <li><strong>Χωρίς Δικαιώματα Δικτύου:</strong> Το Scan Archiva <strong>δεν</strong> ζητά τα δικαιώματα <code>INTERNET</code> ή <code>ACCESS_NETWORK_STATE</code>.</li>
+          <li><strong>Φωτογραφίες &amp; Αρχεία (Χωρίς Ευρεία Δικαιώματα Αποθήκευσης):</strong> Το Scan Archiva <strong>δεν</strong> ζητά ευρεία δικαιώματα αποθήκευσης (όπως <code>READ_EXTERNAL_STORAGE</code> ή <code>READ_MEDIA_IMAGES</code>). Η εισαγωγή εικόνων γίνεται μέσω του Android Photo Picker και η αποθήκευση PDF/εικόνων μέσω Android Scoped Storage (<code>MediaStore</code>) στους φακέλους <code>Documents/ScanArchiva</code> και <code>Pictures/ScanArchiva</code>.</li>
+          <li><strong>Email &amp; Κοινοποίηση Android:</strong> Όταν επιλέγετε <em>Email</em> (<code>ACTION_SEND</code> / <code>SENDTO mailto:</code>) ή <em>Κοινοποίηση</em>, το Android παραδίδει το επιλεγμένο αρχείο απευθείας στην εφαρμογή email ή κοινής χρήσης που επιλέγετε. Ο προγραμματιστής δεν έχει πρόσβαση σε παραλήπτες ή περιεχόμενο μηνυμάτων.</li>
+        </ul>
+
+        <h2>5. Τοπική Αποθήκευση, Android Auto Backup &amp; Δικαίωμα Διαγραφής</h2>
+        <ul>
+          <li><strong>Τοπική Αποθήκευση:</strong> Όλα τα σαρωμένα PDF και οι εικόνες φυλάσσονται αποκλειστικά στον τοπικό χώρο αποθήκευσης της συσκευής σας. Μπορείτε να μετονομάσετε, να κοινοποιήσετε ή να διαγράψετε οριστικά οποιοδήποτε αρχείο ανά πάσα στιγμή μέσα από το Scan Archiva ή την εφαρμογή Αρχείων της συσκευής σας.</li>
+          <li><strong>Αυτόματο Αντίγραφο Συστήματος Android (Auto Backup):</strong> Ελαφριές προτιμήσεις εφαρμογής ενδέχεται να περιλαμβάνονται στο τυπικό Android Auto Backup που διαχειρίζεται η Google στον δικό σας λογαριασμό εφόσον το έχετε ενεργοποιήσει στις ρυθμίσεις Android — ποτέ σε διακομιστές του προγραμματιστή.</li>
+          <li><strong>Πλήρης Αφαίρεση:</strong> Η απεγκατάσταση του Scan Archiva διαγράφει άμεσα όλες τις ρυθμίσεις και την προσωρινή μνήμη της εφαρμογής.</li>
+        </ul>
+
+        <h2>6. Απόρρητο Ανηλίκων</h2>
+        <p>Το Scan Archiva δεν συλλέγει εν γνώσει του προσωπικά δεδομένα από παιδιά κάτω των 16 ετών (ή το εκάστοτε όριο ψηφιακής συναίνεσης του κράτους-μέλους της ΕΕ) ούτε από ενήλικες, καθώς ο προγραμματιστής δεν συλλέγει προσωπικά δεδομένα μέσω της Εφαρμογής.</p>
+
+        <h2>7. GDPR &amp; Δικαιώματα Χρηστών στην Ευρωπαϊκή Ένωση</h2>
+        <p>Επειδή το Scan Archiva δεν συλλέγει ούτε αποθηκεύει προσωπικά δεδομένα σε διακομιστές του προγραμματιστή, διατηρείτε τον πλήρη και άμεσο έλεγχο όλων των αρχείων στη συσκευή σας. Σύμφωνα με τα Άρθρα 13–22 του Γενικού Κανονισμού για την Προστασία Δεδομένων (GDPR), έχετε δικαίωμα ενημέρωσης, πρόσβασης, διόρθωσης, διαγραφής, περιορισμού επεξεργασίας, φορητότητας και εναντίωσης για τυχόν δεδομένα που μας αποστέλλετε οικειοθελώς (π.χ. σε email υποστήριξης).</p>
+        <p>Εάν θεωρείτε ότι παραβιάζονται τα δικαιώματά σας, έχετε επίσης το δικαίωμα υποβολής καταγγελίας στην <strong>Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (ΑΠΔΠΧ)</strong> στη διεύθυνση <a href="https://www.dpa.gr" target="_blank" rel="noopener noreferrer">www.dpa.gr</a>, ή στην αρμόδια εποπτική αρχή της χώρας συνήθους διαμονής σας στην ΕΕ.</p>
+
+        <h2>8. Αλλαγές στην Πολιτική Απορρήτου</h2>
+        <p>Ενδέχεται να ενημερώνουμε την παρούσα Πολιτική Απορρήτου περιοδικά για να αντικατοπτρίζει αλλαγές στην Εφαρμογή ή στη νομοθεσία. Κάθε αναθεωρημένη έκδοση θα δημοσιεύεται σε αυτή τη σελίδα με ενημερωμένη ημερομηνία ισχύος. Δείτε επίσης τους <a href="terms.html">Όρους Χρήσης</a>.</p>
+
+        <h2>9. Επικοινωνία</h2>
+        <p>Για οποιαδήποτε ερώτηση σχετικά με το απόρρητο, αιτήματα GDPR ή υποστήριξη, επικοινωνήστε με τον προγραμματιστή:</p>
+        <p><strong>Γεώργιος Παπαδάκος</strong> (Ελλάδα, ΕΕ)<br />
+        Email: <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner sans">
+      <div>&copy; 2026 Georgios Papadakos &mdash; Scan Archiva</div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span class="lang-en">Overview</span>
+          <span class="lang-el">Επισκόπηση</span>
+        </a>
+        <a href="privacy-policy.html">
+          <span class="lang-en">Privacy Policy</span>
+          <span class="lang-el">Πολιτική Απορρήτου</span>
+        </a>
+        <a href="terms.html">
+          <span class="lang-en">Terms &amp; Conditions</span>
+          <span class="lang-el">Όροι Χρήσης</span>
+        </a>
+        <a href="support.html">
+          <span class="lang-en">Support</span>
+          <span class="lang-el">Υποστήριξη</span>
+        </a>
+        <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.setAttribute('lang', lang);
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-el').classList.toggle('active', lang === 'el');
+      try { localStorage.setItem('scan_archiva_lang', lang); } catch (_) {}
+    }
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('scan_archiva_lang'); } catch (_) {}
+      if (saved === 'el' || (!saved && navigator.language && navigator.language.toLowerCase().startsWith('el'))) {
+        setLang('el');
+      }
+    })();
+  </script>
+</body>
+</html>
